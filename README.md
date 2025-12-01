@@ -2,7 +2,7 @@
 
 > **Oxirgi yangilanish:** 30-Noyabr 2025
 > **Vue.js versiyasi:** 3.5+ (Composition API)
-> **Muallif:** Kiro AI Assistant
+> **Muallif:** Mavlon Yusuf
 > **Til:** O'zbek tili
 
 ## 📊 Progress
